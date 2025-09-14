@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txt_nama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nama:"
+        android:textSize="18sp"/>
+
+    <TextView
+        android:id="@+id/txt_nim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NIM:"
+        android:textSize="18sp"/>
+    <TextView
+        android:id="@+id/txt_quote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quote:"
+        android:textSize="18sp"/>
+
+    <TextView
+        android:id="@+id/txt_jurusan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="jurusan:"
+        android:textSize="18sp"/>
+
+    <Button
+        android:id="@+id/btn_kembali"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kembali"
+        android:layout_marginTop="20dp"/>
+
+
+</LinearLayout>
